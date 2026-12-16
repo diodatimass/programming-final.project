@@ -3,6 +3,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
 public class DepartmentTest {
+
     @Test
     public void testValidDepartmentName() {
         assertTrue(Department.isDepartmentNameValid("Computer Science And Math"));
@@ -14,6 +15,7 @@ public class DepartmentTest {
         assertFalse(Department.isDepartmentNameValid(""));
         assertFalse(Department.isDepartmentNameValid(null));
     }
+
     @Test
     public void testDepartmentConstructor() {
         Department department = new Department("computer science and math");
@@ -36,6 +38,7 @@ public class DepartmentTest {
         department.setDepartmentName("eng111");
         assertEquals("English", department.getDepartmentName());
     }
+
     @Test
     public void testDepartmentIdsIncrease() {
         Department first = new Department("English");
@@ -47,4 +50,3 @@ public class DepartmentTest {
                 second.getDepartmentId());
     }
 }
-

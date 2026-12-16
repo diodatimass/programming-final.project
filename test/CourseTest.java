@@ -35,6 +35,7 @@ public class CourseTest {
 
         assertArrayEquals(new int[]{92}, course.calcStudentsAverage());
     }
+
     @Test
     public void testRegisterAndDropCourse() {
         Department department = new Department("English");
@@ -56,6 +57,7 @@ public class CourseTest {
         assertTrue(student.getRegisteredCourses().isEmpty());
         assertTrue(course.getRegisteredStudents().isEmpty());
     }
+
     @Test
     public void testScoresAfterDroppingStudent() {
         Department department = new Department("History");
@@ -79,6 +81,7 @@ public class CourseTest {
         assertEquals(Integer.valueOf(90),
                 course.getAssignments().get(0).getScores().get(0));
     }
+
     @Test
     public void testCourseNameAndSimplifiedString() {
         Department department = new Department("History");
@@ -92,6 +95,7 @@ public class CourseTest {
         assertEquals(course.getCourseId() + " Roman History 3.0 History",
                 course.toSimplifiedString());
     }
+
     @Test
     public void testCourseToString() {
         Department department = new Department("History");
@@ -137,6 +141,4 @@ public class CourseTest {
 
         assertEquals(1, course.getRegisteredStudents().size());
     }
-
-
 }

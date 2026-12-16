@@ -3,6 +3,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
 public class AddressTest {
+
     @Test
     public void testValidPostalCode() {
         assertTrue(Address.isPostalCodeValid("C7R2A3"));
@@ -15,4 +16,3 @@ public class AddressTest {
         assertFalse(Address.isPostalCodeValid(null));
     }
 }
-

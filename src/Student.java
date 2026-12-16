@@ -2,7 +2,6 @@ import lombok.EqualsAndHashCode;
 import lombok.Getter;
 import lombok.Setter;
 import util.Util;
-
 import java.util.ArrayList;
 import java.util.List;
 
@@ -40,7 +39,6 @@ public class Student {
             registeredCourses.remove(course);
             return false;
         }
-
         return true;
     }
 
@@ -87,5 +85,4 @@ public class Student {
     public void setStudentName(String studentName) {
         this.studentName = Util.toTitleCase(studentName);
     }
-
 }

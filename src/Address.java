@@ -32,6 +32,7 @@ public class Address {
         }
         return true;
     }
+
     public Address(int streetNo, String street, String city, Province province, String postalCode) {
 
         if(isPostalCodeValid(postalCode)) {
@@ -55,4 +56,3 @@ public class Address {
         }
     }
 }
-

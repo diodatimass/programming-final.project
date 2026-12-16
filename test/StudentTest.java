@@ -3,6 +3,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
 public class StudentTest {
+
     @Test
     public void testStudentName() {
         Department department = new Department("History");
@@ -22,6 +23,7 @@ public class StudentTest {
         assertEquals(student.getStudentId() + " Massimo Diodati History",
                 student.toSimplifiedString());
     }
+
     @Test
     public void testStudentToString() {
         Department department = new Department("History");
@@ -39,8 +41,9 @@ public class StudentTest {
         assertTrue(result.contains("World History"));
         assertTrue(result.contains("History"));
     }
+
     @Test
-    public void testStudentIdsIncrease() {
+    public void testStudentIdsIncrease()  {
         Department department = new Department("Math");
 
         Student first = new Student("John Doe", Gender.MALE, null, department);

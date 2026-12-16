@@ -1,5 +1,4 @@
 import lombok.Getter;
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
@@ -19,6 +18,7 @@ public class Assignment {
         this.weight = weight;
         this.scores = new ArrayList<>();
     }
+
     public double calcAssignmentAvg() {
         double total = 0;
         int count = 0;
@@ -53,7 +53,6 @@ public class Assignment {
             } else {
                 score = 90 + random.nextInt(11);
             }
-
             scores.set(i,score);
         }
     }
@@ -62,7 +61,4 @@ public class Assignment {
     public String toString() {
         return assignmentId + " " + assignmentName + "(Weight:  " + weight + "%)";
     }
-
-
-
 }

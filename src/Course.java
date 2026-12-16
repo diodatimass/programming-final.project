@@ -2,7 +2,6 @@ import lombok.EqualsAndHashCode;
 import lombok.Getter;
 import lombok.Setter;
 import util.Util;
-
 import java.util.ArrayList;
 import java.util.List;
 
@@ -19,7 +18,6 @@ public class Course {
     private List<Student> registeredStudents;
     private List<Integer> finalScores;
     private static int nextId = 1;
-
 
     public Course(String courseName,double credits,Department department) {
         this.courseId = "C-" + department.getDepartmentId() + "-" + String.format("%02d", nextId);
@@ -52,7 +50,6 @@ public class Course {
         for (int i = 0; i < assignments.size(); i++) {
             assignments.get(i).getScores().add(null);
         }
-
         finalScores.add(null);
         return true;
     }
@@ -89,7 +86,6 @@ public class Course {
                 averages[i] = (int) Math.round(weightedTotal / weightTotal);
             }
         }
-
         return averages;
     }
 

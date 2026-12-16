@@ -3,6 +3,7 @@ import util.Util;
 import static org.junit.jupiter.api.Assertions.*;
 
 public class UtilTest {
+
     @Test
     public void testTitleCase() {
         assertEquals("Computer Science And Math", Util.toTitleCase("computer science and math"));

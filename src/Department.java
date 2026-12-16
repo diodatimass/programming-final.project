@@ -42,5 +42,4 @@ public class Department {
             this.departmentName = Util.toTitleCase(departmentName);
         }
     }
-
 }

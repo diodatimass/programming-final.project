@@ -3,6 +3,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
 public class AssignmentTest {
+
     @Test
     public void testAssignmentAverage() {
         Assignment assignment = new Assignment("Quiz", 20);
@@ -20,6 +21,7 @@ public class AssignmentTest {
 
         assertEquals(0.0, assignment.calcAssignmentAvg(), 0.001);
     }
+
     @Test
     public void testAssignmentToString() {
         Assignment assignment = new Assignment("Quiz", 25);
@@ -29,5 +31,4 @@ public class AssignmentTest {
         assertTrue(result.contains("Quiz"));
         assertTrue(result.contains("25"));
     }
-
 }
