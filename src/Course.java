@@ -169,6 +169,4 @@ public class Course {
     public void setStudentName(String studentName) {
         this.studentName = Util.toTitleCase(studentName);
     }
-
-
 }
