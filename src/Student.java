@@ -1,8 +1,14 @@
+import lombok.EqualsAndHashCode;
+import lombok.Getter;
+import lombok.Setter;
 import util.Util;
 
 import java.util.ArrayList;
 import java.util.List;
 
+@Getter
+@Setter
+@EqualsAndHashCode(of = "studentId")
 public class Student {
     private String studentId;
     private String studentName;
@@ -58,6 +64,25 @@ public class Student {
 
         course.getFinalScores().remove(studentIndex);
         return true;
+    }
+    public String toSimplifiedString() {
+        return studentId + " " + studentName + " "
+                + department.getDepartmentName();
+    }
+
+    @Override
+    public String toString() {
+        String result = studentId + " " + studentName + " " + gender
+                + " " + address + " " + department;
+
+        for (int i = 0; i < registeredCourses.size(); i++) {
+            Course course = registeredCourses.get(i);
+            result += "\n" + course.getCourseId()
+                    + " " + course.getCourseName()
+                    + " " + course.getDepartment().getDepartmentName();
+        }
+
+        return result;
     }
 
 }
